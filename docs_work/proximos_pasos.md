@@ -24,6 +24,12 @@
 | D8 | Volver a ejecutar las pruebas de navegador | A: instalar el navegador de Playwright en este equipo (descarga) · B: ejecutarlas en otro equipo | **A** |
 | D9 | RF-89 dice que la carga de cuentas propone por empresa y nombre y comprueba el importe; **la hecha cruzó por DNI sin importes** | A: reescribir RF-89 y HU-48 con lo hecho · B: añadir la comprobación del importe | **A**: la carga ya está hecha y el DNI es mejor clave |
 | D10 | `README` y SSD dicen que la webapp está **sin desplegar**; `CLAUDE.md`, que está **desplegada en pruebas** | A: confirmar cuál es y corregir los otros · B: dejarlo | **A** |
+| D11 | *(17 dic)* **Prueba de cruce banco ↔ SAGE** (`docs_work/docs_prueba_cruce_abonos_171226/`, aún sin nada versionado): dónde van el Excel final de SAGE y los resultados (llevan importes por persona) | A: subcarpeta ignorada `docs_sage_y_resultados_171226/` · B: ignorar toda la prueba · C: dejarlo | **A**: el código y las notas sí se versionan |
+| D12 | *(17 dic)* Dónde se guarda el resultado del cruce banco ↔ SAGE (casos, importe a abonar y abono realizado) | A: ampliar `informe_AAAA-MM` de `VAP_Pagos` · B: libro nuevo `Control_Abonos_VAP` · C: vista sin huellas en `Control_Abonos_VAP` | **A**: ya existe y cumple ADR-0019; B duplica DNI e importes en otro libro |
+| D13 | *(17 dic)* La pantalla no acepta `.xls` y el banco entrega **41 `.xls` paginados** de unos 10 pagos | A: convertir por Drive (sin probar) · B: leerlos en el navegador con una librería · C: convertir a mano | **A**, probándolo antes con un fichero ficticio |
+| D14 | *(17 dic)* Huella en el ensayo local, que debe parecerse a lo real | A: clave local de usar y tirar (credencial: se detalla antes de crearla) · B: cuenta en claro en la carpeta ignorada | **A** |
+| D15 | *(17 dic)* Qué cuenta como «abono realizado»: estado `EMITIDA`, la orden XML de Sabadell (`pain.001`) y a qué mes van los pagos del 01-12 | Administración | Preguntar antes de dar por buenos los casos 2 a 5 |
+| D16 | *(17 dic)* Registrar la prueba como objetivo (los ficheros del banco son de **octubre y noviembre**; el SAGE debe ser del mismo mes) | A: `OB-48` en un sprint nuevo por arriba · B: dentro de OB-47 · C: no registrarla hasta ver el resultado | **B**: es el ensayo de OB-47 con SAGE como fuente de importes |
 
 ### Siguientes pasos del usuario
 

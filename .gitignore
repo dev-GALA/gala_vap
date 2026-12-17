@@ -26,3 +26,6 @@ playwright-report/
 
 # Marcas que Windows añade a los ficheros descargados
 *:Zone.Identifier
+
+# Prueba de cruce de abonos (2026-12-17): ficheros reales de los bancos, sea cual sea su extensión
+docs_work/docs_prueba_cruce_abonos_171226/docs_abonos_bancos_171226/

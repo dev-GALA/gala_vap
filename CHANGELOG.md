@@ -8,6 +8,17 @@ el diseño del sistema, en [`docs_solutions/docs_design/SSD.md`](docs_solutions/
 
 ---
 
+## [Sin publicar] · 17 dic 2026 · Preparación de la prueba de cruce banco ↔ SAGE
+
+### Añadido
+- `.gitignore` ignora la carpeta entera de los ficheros del banco de la prueba (`docs_work/docs_prueba_cruce_abonos_171226/docs_abonos_bancos_171226/`), **sea cual sea su extensión**: el banco entrega también `.txt`, `.pdf` o Norma 34/43, que la regla por extensión no cubría.
+- Decisiones D11 a D16 en [proximos_pasos.md](docs_work/proximos_pasos.md): dónde van SAGE y los resultados, dónde se guarda el cruce, lectura de `.xls`, huella en el ensayo, qué cuenta como abono y cómo se registra la prueba.
+
+### Pruebas
+- Vitest 2.096 pasan y 41 documentan defectos; verificador de trazabilidad sin errores (17 avisos previos); linter limpio. No hay código nuevo.
+
+---
+
 ## [Sin publicar] · 25 nov 2026 · Identificador armonizado, DNI como clave y huellas cargadas
 
 ### Hecho en los libros reales (lo ejecutó el usuario)
